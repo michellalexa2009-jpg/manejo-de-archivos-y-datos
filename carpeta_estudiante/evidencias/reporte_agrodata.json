@@ -1,0 +1,63 @@
+{
+  "registros": [
+    {
+      "fecha": "fecha",
+      "producto": "producto",
+      "cantidad": "cantidad",
+      "unidad": "unidad",
+      "responsable": "responsable"
+    },
+    {
+      "fecha": "2026-05-01",
+      "producto": "Leche",
+      "cantidad": "18",
+      "unidad": "litros",
+      "responsable": "Ana"
+    },
+    {
+      "fecha": "2026-05-02",
+      "producto": "Maiz",
+      "cantidad": "42",
+      "unidad": "kilos",
+      "responsable": "Carlos"
+    },
+    {
+      "fecha": "2026-05-03",
+      "producto": "Cafe",
+      "cantidad": "25",
+      "unidad": "kilos",
+      "responsable": "Luisa"
+    },
+    {
+      "fecha": "2026-05-04",
+      "producto": "Leche",
+      "cantidad": "0",
+      "unidad": "litros",
+      "responsable": "Ana"
+    },
+    {
+      "fecha": "2026-05-05",
+      "producto": "Platano",
+      "cantidad": "-8",
+      "unidad": "racimos",
+      "responsable": "Pedro"
+    },
+    {
+      "fecha": "2026-05-06",
+      "producto": "Yuca",
+      "cantidad": "abc",
+      "unidad": "kilos",
+      "responsable": "Marta"
+    },
+    {
+      "fecha": "2026-05-07",
+      "producto": "Maiz",
+      "cantidad": "42",
+      "unidad": "kilos",
+      "responsable": "Carlos"
+    },
+    {
+      "fecha": ""
+    }
+  ]
+}
